@@ -1,0 +1,505 @@
+/* General Styles */
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+header { background: #f4f4f4; padding: 10px; }
+.logo { font-size: 24px; font-weight: bold; }
+nav ul { list-style: none; display: flex; justify-content: center; gap: 20px; }
+nav ul li a { text-decoration: none; color: #333; padding: 10px; }
+nav ul li a.btn { background: #007bff; color: white; border-radius: 5px; }
+section { padding: 20px; text-align: center; }
+footer { background: #f4f4f4; padding: 10px; text-align: center; position: fixed; width: 100%; bottom: 0; }
+
+/* Profile Dropdown */
+.profile-icon { position: relative; display: inline-block; }
+.profile-img { width: 30px; height: 30px; cursor: pointer; }
+.dropdown-content { display: none; position: absolute; right: 0; background-color: #f9f9f9; min-width: 160px; box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2); z-index: 1; }
+.dropdown-content a { color: black; padding: 12px 16px; text-decoration: none; display: block; }
+.dropdown-content a:hover { background-color: #f1f1f1; }
+.show { display: block; }
+
+/* Home Section */
+.home h1 { font-size: 36px; }
+.home img { max-width: 100%; }
+
+/* About Section */
+.about-content { display: flex; gap: 20px; }
+.about-content img { max-width: 200px; }
+
+/* Services Section */
+.service-boxes { display: flex; justify-content: space-around; }
+.service { max-width: 200px; }
+.service img { max-width: 100%; }
+
+/* Process Section */
+.process-steps { display: flex; justify-content: space-around; }
+.process-steps div { max-width: 200px; }
+.process-steps img { max-width: 100%; }
+
+/* Reviews Section */
+.review-list { display: flex; justify-content: space-around; }
+.review { max-width: 200px; }
+.circle { border-radius: 50%; width: 50px; height: 50px; }
+.stars { color: gold; }
+
+/* Table Styles */
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+th { background-color: #f2f2f2; }
+
+
+
+
+/* Login Page Styles */
+.login-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 100px); /* Adjust based on header/footer height */
+    background-color: #e6f0fa;
+    padding: 20px;
+}
+
+.login-section h2 {
+    color: #1e90ff;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.login-form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.login-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    color: #fff;
+    background-color: #1e90ff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.login-btn:hover {
+    background-color: #1c86ee;
+}
+
+.register-link {
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+.register-link a {
+    color: #1e90ff;
+    text-decoration: none;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* Register Page Styles */
+.register-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 100px);
+    background-color: #e6f0fa;
+    padding: 20px;
+}
+
+.register-section h2 {
+    color: #1e90ff;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.register-form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.register-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    color: #fff;
+    background-color: #1e90ff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.register-btn:hover {
+    background-color: #1c86ee;
+}
+
+.login-link {
+    margin-top: 15px;
+    font-size: 0.9em;
+}
+
+.login-link a {
+    color: #1e90ff;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard Table Styles */
+.dashboard-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: #e6f0fa;
+    min-height: calc(100vh - 100px);
+}
+
+.dashboard-section h2 {
+    color: #1e90ff;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.appointments-table {
+    width: 100%;
+    max-width: 800px;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.appointments-table th,
+.appointments-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.appointments-table th {
+    background-color: #1e90ff;
+    color: white;
+}
+
+.appointments-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.appointments-table tr:hover {
+    background-color: #e9ecef;
+}
+
+.appointments-table td[colspan="2"] {
+    text-align: center;
+    font-style: italic;
+    color: #666;
+}
+
+
+/* Booking Page Styles */
+.booking-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 100px);
+    background-color: #e6f0fa;
+    padding: 20px;
+}
+
+.booking-section h2 {
+    color: #1e90ff;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.booking-form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.booking-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    color: #fff;
+    background-color: #1e90ff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.booking-btn:hover {
+    background-color: #1c86ee;
+}
+
+
+
+
+/* Profile Page Styles */
+.profile-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 100px);
+    background-color: #e6f0fa;
+    padding: 20px;
+}
+
+.profile-section h2 {
+    color: #1e90ff;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+.profile-details {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: left;
+}
+
+.profile-details p {
+    margin: 10px 0;
+    font-size: 1em;
+    color: #333;
+}
+
+.profile-details strong {
+    font-weight: bold;
+}
+
+
+/* Admin Layout Styles */
+.admin-container {
+    display: flex;
+    min-height: calc(100vh - 50px); /* Adjust based on footer height */
+}
+
+.admin-sidebar {
+    width: 250px;
+    background-color: #222; /* Dark background like the image */
+    color: white;
+    padding: 20px 0;
+    position: fixed;
+    height: 100%;
+}
+
+.admin-sidebar h3 {
+    font-size: 1.2em;
+    padding: 10px 20px;
+    margin: 0;
+    background-color: #333; /* Slightly lighter header */
+}
+
+.admin-sidebar ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.admin-sidebar ul li {
+    padding: 10px 20px;
+}
+
+.admin-sidebar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1em;
+    display: flex;
+    align-items: center;
+}
+
+.admin-sidebar ul li a .icon {
+    margin-right: 10px;
+    font-size: 1.2em;
+}
+
+.admin-sidebar ul li a.active {
+    background-color: #4a90e2; /* Blue background for active item */
+    border-radius: 4px;
+}
+
+.admin-sidebar ul li a:hover:not(.active) {
+    background-color: #333; /* Hover effect */
+    border-radius: 4px;
+}
+
+.admin-content {
+    margin-left: 250px;
+    padding: 20px;
+    width: calc(100% - 250px);
+    background-color: #e6f0fa;
+}
+
+.admin-content h2 {
+    color: #1e90ff;
+    font-size: 2em;
+    margin-bottom: 20px;
+}
+
+/* Reuse existing table and form styles */
+.appointments-table {
+    width: 100%;
+    max-width: 1000px;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.appointments-table th,
+.appointments-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.appointments-table th {
+    background-color: #1e90ff;
+    color: white;
+}
+
+.appointments-table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+.appointments-table tr:hover {
+    background-color: #e9ecef;
+}
+
+.booking-form {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    font-size: 1em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.booking-btn {
+    width: 100%;
+    padding: 10px;
+    font-size: 1em;
+    color: #fff;
+    background-color: #1e90ff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.booking-btn:hover {
+    background-color: #1c86ee;
+}
